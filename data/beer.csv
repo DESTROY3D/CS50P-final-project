@@ -1,0 +1,534 @@
+city,country,Domestic Beer (0.5 liter draught) - Restaurant,Imported Beer (0.33 liter bottle) - Restaurant,Domestic Beer (0.5 liter bottle) - Market,Imported Beer (0.33 liter bottle) - Market
+Leuven,Belgium,5.73,4.58,2.33,
+Saint Petersburg,Russia,2.38,2.38,1.12,1.93
+Samara,Russia,1.01,2.38,0.86,1.58
+Algiers,Algeria,1.87,2.29,1.08,1.95
+Guadalajara,Mexico,2.8,4.62,1.78,3.56
+Ufa,Russia,3.28,2.68,0.88,1.69
+Mexico City,Mexico,3.25,5.88,1.92,4.39
+Monterrey,Mexico,2.8,4.48,1.81,3.03
+Voronezh,Russia,1.79,,0.91,1.67
+Yekaterinburg,Russia,1.79,2.98,1.13,2.42
+Sarajevo,Bosnia And Herzegovina,2.95,2.95,0.97,1.52
+"Salem, OR",United States,4.75,7.0,1.65,
+Dushanbe,Tajikistan,1.15,,,
+Burgas,Bulgaria,2.05,2.92,0.99,1.87
+Belgrade,Serbia,3.43,3.9,0.9,1.6
+Remagen,Germany,3.87,4.01,1.62,2.25
+Plovdiv,Bulgaria,2.72,3.51,1.12,1.89
+Osaka,Japan,2.5,3.76,1.89,
+Sofia,Bulgaria,3.22,3.52,1.11,1.76
+Stara Zagora,Bulgaria,1.87,1.76,1.14,1.75
+Varna,Bulgaria,2.93,3.51,1.17,1.85
+Novi Sad,Serbia,2.93,3.9,0.88,2.33
+Podgorica,Montenegro,3.15,3.44,1.07,1.82
+Tokyo,Japan,3.76,5.01,1.88,2.63
+"Qingdao, Shandong",China,1.02,,1.02,1.55
+Rijeka,Croatia,3.95,,1.67,2.18
+New Taipei City,Taiwan,1.64,2.5,1.44,2.03
+Almaty,Kazakhstan,1.6,3.73,1.0,2.3
+Astana (Nur-Sultan),Kazakhstan,1.24,2.48,1.08,1.92
+Bratislava,Slovakia,3.44,3.44,1.12,1.96
+Zagreb,Croatia,3.44,4.58,1.71,2.41
+Larnaca,Cyprus,3.44,4.01,1.83,2.54
+Limassol,Cyprus,4.58,5.73,1.64,2.7
+Abu Dhabi,United Arab Emirates,10.89,11.17,2.33,2.32
+Nicosia,Cyprus,4.58,5.73,1.87,2.82
+Dubai,United Arab Emirates,13.61,13.61,2.47,3.15
+Ras al-Khaimah,United Arab Emirates,10.21,,2.59,2.93
+Brno,Czech Republic,2.58,2.81,0.89,1.89
+Panama City,Panama,3.0,4.0,1.41,2.58
+Olomouc,Czech Republic,2.34,1.99,0.84,1.77
+Ostrava,Czech Republic,2.29,2.36,0.89,2.04
+Plzen,Czech Republic,2.81,2.69,1.27,1.66
+Prague,Czech Republic,2.81,3.28,1.25,2.06
+Kuala Lumpur,Malaysia,4.6,6.38,3.45,5.06
+Kuching,Malaysia,4.34,4.6,3.74,4.27
+Aalborg,Denmark,7.67,6.71,1.87,2.95
+Aarhus,Denmark,9.2,7.67,1.93,2.71
+Copenhagen,Denmark,8.82,8.43,1.85,2.55
+Ljubljana,Slovenia,3.44,4.58,1.53,2.09
+Odense,Denmark,8.02,6.5,1.93,3.09
+Pisa,Italy,8.02,5.73,4.05,5.14
+Alicante,Spain,3.44,3.44,1.13,2.15
+Barcelona,Spain,4.58,4.58,1.38,2.55
+Bilbao,Spain,3.72,3.21,,
+Lima,Peru,2.78,4.38,1.86,3.38
+Tashkent,Uzbekistan,1.4,3.49,1.26,3.27
+Granada,Spain,3.44,4.58,1.12,
+Las Palmas de Gran Canaria,Spain,2.86,3.72,1.82,2.72
+Ulaanbaatar,Mongolia,2.38,3.36,1.55,1.78
+Madrid,Spain,4.01,4.58,1.38,2.34
+Tallinn,Estonia,6.87,6.59,1.93,2.44
+Tartu,Estonia,5.73,6.87,2.09,2.24
+Oviedo,Spain,4.01,4.3,,2.94
+Palma de Mallorca,Spain,4.58,3.44,1.35,1.78
+"Irvine, CA",United States,8.0,8.85,1.73,
+Seville (Sevilla),Spain,2.52,3.44,1.23,2.18
+Santa Cruz,Bolivia,1.45,1.95,1.39,2.2
+Valencia,Spain,3.44,4.41,1.3,1.85
+Navi Mumbai,India,2.14,3.22,1.76,
+San Juan,Puerto Rico,3.0,5.0,2.84,4.0
+Lund,Sweden,8.24,7.44,,2.21
+Belo Horizonte,Brazil,2.09,3.04,1.22,2.29
+Uppsala,Sweden,8.77,10.63,2.58,2.82
+Campinas,Brazil,1.9,3.04,1.47,2.43
+Basel,Switzerland,10.09,7.82,2.58,3.1
+Bern,Switzerland,9.46,6.94,2.32,2.59
+Geneva,Switzerland,10.09,8.83,3.2,3.61
+Budva,Montenegro,3.44,3.72,1.09,1.75
+Agadir,Morocco,5.33,,2.79,
+Stockholm,Sweden,7.97,7.97,2.25,2.45
+Buenos Aires,Argentina,4.0,4.5,2.21,3.37
+San Jose,Costa Rica,2.89,4.7,2.74,3.3
+Lausanne,Switzerland,10.72,10.09,2.88,3.59
+Casablanca,Morocco,3.73,5.33,2.94,3.18
+Curitiba,Brazil,2.28,3.8,1.29,2.34
+Lugano,Switzerland,10.09,7.57,,
+Lodz,Poland,4.82,5.09,1.19,1.82
+Montreal,Canada,5.82,7.1,2.52,3.21
+Sao Paulo,Brazil,2.28,3.32,1.44,2.55
+Fortaleza,Brazil,1.9,3.8,1.29,1.68
+Gothenburg,Sweden,7.44,7.97,2.18,2.41
+Marrakech,Morocco,6.0,5.5,2.51,2.83
+Dnipro,Ukraine,1.36,1.59,0.82,1.31
+Nice,France,8.02,7.45,,
+Rabat,Morocco,5.33,3.2,2.72,2.74
+Zug,Switzerland,10.09,7.88,3.05,
+Zurich,Switzerland,10.09,8.83,2.92,3.38
+Tangier,Morocco,4.0,3.2,,
+Stavanger,Norway,12.5,10.41,3.73,4.4
+Ankara,Turkey,4.06,4.51,2.13,3.19
+Antalya,Turkey,2.71,4.51,1.98,2.63
+Pristina,Kosovo (Disputed Territory),2.29,2.29,0.92,1.22
+Medellin,Colombia,1.88,3.36,1.22,2.58
+Constanta,Romania,2.29,3.49,1.09,1.87
+Bursa,Turkey,2.2,2.93,2.03,2.26
+Pattaya,Thailand,2.29,2.51,1.76,2.96
+Jerusalem,Israel,10.0,8.71,3.12,3.89
+"Knoxville, TN",United States,6.75,6.75,1.96,
+Kingston,Canada,6.01,,2.29,
+Eskisehir,Turkey,3.84,4.85,2.14,3.05
+Malaga,Spain,3.44,4.58,1.25,2.22
+Istanbul,Turkey,4.51,5.64,2.33,3.57
+Porto Alegre,Brazil,2.28,3.8,1.1,1.97
+Izmir,Turkey,3.61,5.53,2.08,3.06
+Espoo,Finland,9.17,,3.95,4.96
+Helsinki,Finland,9.17,8.02,3.45,4.03
+Asuncion,Paraguay,1.7,1.85,1.14,1.66
+Recife,Brazil,1.52,3.32,1.1,1.47
+Mersin,Turkey,2.48,3.95,2.2,2.87
+Rio de Janeiro,Brazil,2.28,3.42,1.26,2.43
+Hangzhou,China,1.16,2.18,0.8,1.62
+Salvador,Brazil,2.47,3.8,1.36,1.98
+Kochi,India,1.66,2.14,1.77,2.64
+Oulu,Finland,8.02,8.02,3.74,3.67
+Treviso,Italy,6.87,5.16,1.35,
+Kathmandu,Nepal,2.58,3.39,2.29,3.15
+Cordoba,Argentina,3.0,3.15,2.08,3.18
+Tampere,Finland,8.02,9.17,3.22,3.41
+Turku,Finland,9.8,9.45,3.98,4.12
+Brampton,Canada,5.1,,,
+Bordeaux,France,8.02,6.87,,
+Kharkiv,Ukraine,0.95,1.42,0.74,1.18
+Heraklion,Greece,5.73,5.44,2.13,2.98
+Perm,Russia,1.19,1.96,0.98,1.85
+Kiev (Kyiv),Ukraine,1.36,1.82,0.91,1.49
+Calgary,Canada,5.82,5.82,2.76,3.75
+Grenoble,France,6.87,6.87,,
+Brasilia,Brazil,1.9,3.42,1.19,2.56
+Edmonton,Canada,5.82,6.01,3.27,3.15
+Lille,France,8.02,5.73,2.48,
+Guelph,Canada,5.1,,,
+Lyon,France,8.02,5.73,2.97,3.29
+Hamilton,Canada,5.1,6.55,2.42,
+Sousse,Tunisia,1.71,1.71,1.07,1.2
+Marseille,France,6.87,6.87,,4.01
+Kelowna,Canada,5.46,6.18,2.39,3.02
+Halifax,Canada,5.82,6.19,3.93,4.48
+Montpellier,France,5.73,4.58,3.45,3.79
+Kitchener,Canada,5.46,5.82,2.72,3.38
+Odessa (Odesa),Ukraine,1.59,1.7,0.82,1.42
+London,Canada,5.82,7.1,2.56,3.0
+Paris,France,8.02,6.87,2.58,3.97
+Mississauga,Canada,5.82,5.82,2.37,2.69
+Moncton,Canada,4.46,5.82,,
+Thessaloniki,Greece,5.73,5.73,1.97,2.96
+Strasbourg,France,6.87,5.44,2.21,
+Ottawa,Canada,5.82,6.55,2.63,3.29
+Regina,Canada,6.73,6.19,3.62,3.49
+Kosice,Slovakia,2.86,2.29,1.11,2.03
+Toulouse,France,8.02,5.73,3.56,3.43
+"Albuquerque, NM",United States,6.0,8.0,2.45,3.61
+"St. John's, Newfoundland and Labrador",Canada,5.1,5.19,4.17,4.6
+Split,Croatia,5.16,5.16,1.73,2.27
+Aachen,Germany,4.58,5.73,1.08,1.49
+Saskatoon,Canada,4.37,6.19,2.87,3.5
+Augsburg,Germany,5.1,6.01,1.0,1.46
+"Anchorage, AK",United States,8.25,8.5,1.73,
+Windhoek,Namibia,1.79,2.24,1.41,1.57
+"Arlington, VA",United States,8.0,9.0,2.11,
+Berlin,Germany,5.16,4.58,1.18,1.75
+"Atlanta, GA",United States,6.0,8.0,3.97,5.13
+Aberdeen,United Kingdom,6.89,6.7,2.66,3.09
+Surrey,Canada,5.82,6.92,2.57,3.26
+"Austin, TX",United States,7.0,8.0,2.78,3.22
+Toronto,Canada,6.55,7.28,2.48,3.09
+Bonn,Germany,5.73,,1.03,1.55
+Auckland,New Zealand,7.11,6.95,2.82,3.23
+Vancouver,Canada,5.82,6.55,3.32,3.66
+Braunschweig,Germany,6.01,3.44,1.0,1.54
+"Baltimore, MD",United States,7.0,8.0,2.6,3.86
+Victoria,Canada,5.1,6.92,3.75,4.1
+Christchurch,New Zealand,6.95,6.95,3.73,4.63
+Bremen,Germany,5.73,4.58,1.05,1.44
+Windsor,Canada,5.1,5.33,1.93,3.31
+"Birmingham, AL",United States,4.0,6.0,2.38,3.61
+Belfast,United Kingdom,7.96,6.93,2.89,3.2
+Winnipeg,Canada,5.82,6.55,3.02,3.29
+"Boise, ID",United States,6.5,6.5,2.1,3.2
+Chemnitz,Germany,5.16,,1.19,1.5
+"Boston, MA",United States,8.0,9.0,3.17,5.16
+Birmingham,United Kingdom,6.63,6.63,3.54,3.33
+Cologne,Germany,5.5,5.16,1.08,1.51
+George Town,Cayman Islands,7.19,,4.14,5.29
+"Buffalo, NY",United States,5.25,7.0,2.06,4.0
+Darmstadt,Germany,5.73,5.16,1.11,1.45
+"Charlotte, NC",United States,5.5,8.0,2.4,3.38
+Bournemouth,United Kingdom,7.62,,,
+Dortmund,Germany,5.44,4.7,1.0,1.49
+New Cairo,Egypt,1.72,,,
+Dresden,Germany,5.73,6.42,1.06,1.4
+"Chicago, IL",United States,7.0,9.0,3.02,3.51
+Bristol,United Kingdom,7.96,6.63,2.82,3.55
+Erfurt,Germany,4.58,,1.07,1.54
+"Cincinnati, OH",United States,6.0,7.25,2.12,2.59
+Erlangen,Germany,5.16,,1.03,1.53
+"Cleveland, OH",United States,6.0,8.0,2.36,3.71
+Essen,Germany,5.73,,0.96,1.4
+"Colorado Springs, CO",United States,6.0,7.12,2.28,4.63
+Cambridge,United Kingdom,7.96,6.63,3.28,4.04
+Frankfurt,Germany,5.73,5.16,1.06,1.53
+"Columbus, OH",United States,6.0,7.0,2.15,2.8
+Cardiff,United Kingdom,6.63,5.97,3.08,3.53
+Freiburg im Breisgau,Germany,5.73,4.58,0.98,1.52
+"Dallas, TX",United States,7.0,7.5,3.45,4.89
+"Denver, CO",United States,7.0,8.0,2.72,3.95
+Coventry,United Kingdom,5.97,4.97,,1.9
+Hamburg,Germany,5.73,5.16,1.18,1.45
+Bolzano-Bozen,Italy,6.01,5.16,1.58,
+Hanover,Germany,5.73,4.58,1.06,1.65
+"Fort Worth, TX",United States,5.5,9.0,1.86,3.77
+Wellington,New Zealand,6.8,6.95,3.38,3.02
+Dundee,United Kingdom,5.7,,3.26,3.24
+"Charleston, SC",United States,7.5,8.0,2.15,
+Santiago,Chile,3.81,4.9,1.7,2.43
+Merida,Mexico,2.9,3.57,1.48,2.4
+Karlsruhe,Germany,5.16,4.58,1.07,1.49
+Edinburgh,United Kingdom,7.96,6.63,2.66,3.23
+Kassel,Germany,5.44,,1.01,1.65
+Kiel,Germany,5.73,4.58,1.08,1.47
+Glasgow,United Kingdom,6.36,6.63,3.12,3.22
+"Honolulu, HI",United States,10.0,10.5,2.97,5.75
+Leipzig,Germany,5.73,4.58,0.99,1.42
+"Houston, TX",United States,6.0,7.5,2.32,3.42
+Mainz,Germany,5.38,4.87,0.97,1.52
+"Indianapolis, IN",United States,7.0,8.0,2.08,3.3
+Barranquilla,Colombia,2.66,3.61,1.07,1.44
+Mannheim,Germany,5.16,4.87,0.95,1.42
+Bogota,Colombia,1.61,2.69,1.19,2.15
+Munich,Germany,5.73,5.73,1.16,1.57
+"Jacksonville, FL",United States,6.0,7.5,2.22,3.33
+Leeds,United Kingdom,7.29,7.86,2.8,2.95
+"Jersey City, NJ",United States,8.0,,1.73,
+Cali,Colombia,1.51,3.22,1.2,2.1
+Leicester,United Kingdom,6.63,5.3,2.66,3.17
+"Kansas City, MO",United States,7.0,7.78,1.98,3.88
+Nuremberg,Germany,5.04,5.16,1.03,1.52
+"Las Vegas, NV",United States,7.0,10.0,2.23,2.52
+The Hague (Den Haag),Netherlands,6.87,8.02,1.42,1.94
+London,United Kingdom,8.62,7.96,3.34,3.96
+"Los Angeles, CA",United States,8.0,9.25,3.06,2.78
+"Louisville, KY",United States,6.0,7.0,2.84,3.86
+Manchester,United Kingdom,7.36,6.63,2.58,3.34
+"Madison, WI",United States,6.18,7.0,2.65,4.37
+Milton Keynes,United Kingdom,6.63,5.97,2.73,2.4
+Valletta,Malta,5.59,5.16,,1.79
+Regensburg,Germany,4.3,,1.07,1.6
+Newcastle upon Tyne,United Kingdom,6.63,6.63,3.03,3.41
+"Miami, FL",United States,8.0,9.0,2.6,3.56
+"Milwaukee, WI",United States,6.0,7.5,2.06,3.68
+"Minneapolis, MN",United States,6.0,8.0,2.83,5.07
+Ajman,United Arab Emirates,10.89,,,
+Taichung,Taiwan,1.56,2.81,1.56,
+Nottingham,United Kingdom,5.97,5.3,3.38,4.99
+"New Orleans, LA",United States,6.0,8.0,2.51,3.93
+Stuttgart,Germany,5.73,5.73,1.03,1.51
+Oxford,United Kingdom,8.95,7.96,3.41,3.39
+"New York, NY",United States,8.0,10.0,3.56,4.28
+Lagos,Nigeria,1.0,2.0,0.72,0.91
+Wiesbaden,Germany,5.73,5.16,1.06,1.52
+Reading,United Kingdom,8.62,6.62,2.24,
+"Oakland, CA",United States,8.0,8.0,1.73,
+"Oklahoma City, OK",United States,6.0,9.0,1.94,2.76
+Chandigarh,India,1.93,3.16,1.71,2.77
+"Omaha, NE",United States,6.0,7.47,1.77,
+"Orlando, FL",United States,6.0,8.0,2.99,3.53
+Sheffield,United Kingdom,5.77,5.3,3.15,3.24
+Athens,Greece,5.73,5.73,1.97,2.75
+"Philadelphia, PA",United States,6.0,7.0,2.26,4.37
+Southampton,United Kingdom,7.62,6.63,2.92,
+"Phoenix, AZ",United States,6.0,8.0,2.38,3.03
+"Pittsburgh, PA",United States,6.0,8.0,2.11,3.95
+"Portland, OR",United States,7.0,6.25,3.1,5.07
+"Raleigh, NC",United States,6.0,7.0,2.33,2.78
+"Reno, NV",United States,8.0,9.0,2.03,3.36
+"Richmond, VA",United States,6.5,8.0,2.28,
+"Rochester, NY",United States,4.5,,2.43,3.73
+"Sacramento, CA",United States,8.0,8.0,2.67,3.75
+Budapest,Hungary,3.26,3.2,1.19,1.95
+"Saint Louis, MO",United States,5.2,6.0,2.87,3.3
+Debrecen,Hungary,1.75,2.18,1.2,1.74
+"Salt Lake City, UT",United States,7.0,9.0,2.58,3.27
+"San Antonio, TX",United States,5.25,6.0,2.83,3.36
+Quebec City,Canada,5.46,5.46,3.01,3.77
+"San Diego, CA",United States,8.0,10.0,1.94,3.47
+"San Francisco, CA",United States,8.0,9.0,3.06,3.77
+York,United Kingdom,6.63,6.63,,
+Szeged,Hungary,2.18,2.17,1.21,1.93
+"San Jose, CA",United States,9.0,10.0,2.4,3.43
+"Seattle, WA",United States,8.0,8.0,3.63,4.64
+"Spokane, WA",United States,6.5,6.0,2.03,5.25
+"Tacoma, WA",United States,8.0,7.0,1.73,4.86
+Malmo,Sweden,8.5,8.5,2.3,2.54
+"Tampa, FL",United States,7.0,9.0,2.69,4.6
+"Tucson, AZ",United States,7.0,7.75,2.48,3.3
+"Washington, DC",United States,8.0,10.0,3.28,5.5
+"Wichita, KS",United States,5.25,6.0,2.21,3.8
+"Columbia, SC",United States,5.0,7.0,1.97,3.08
+Montevideo,Uruguay,4.44,3.7,2.49,3.04
+Abidjan,Ivory Coast,1.05,1.75,1.05,1.36
+Kigali,Rwanda,1.03,2.57,1.03,1.85
+Brighton,United Kingdom,8.62,8.29,2.86,3.18
+Reykjavik,Iceland,12.4,11.2,3.81,3.52
+Caracas,Venezuela,1.5,3.0,1.5,1.89
+Cebu,Philippines,1.5,2.0,1.24,1.8
+Cork,Ireland,6.87,6.3,3.95,3.57
+Davao,Philippines,1.67,,1.32,1.55
+Dublin,Ireland,8.02,6.87,4.09,3.71
+Heidelberg,Germany,5.16,,0.95,1.46
+Penang,Malaysia,4.47,4.85,3.06,4.22
+Galway,Ireland,7.45,6.87,4.12,4.6
+Santo Domingo,Dominican Republic,2.48,4.95,2.57,3.2
+Limerick,Ireland,6.87,6.87,2.91,3.51
+Makati,Philippines,2.5,3.58,1.42,2.11
+Adelaide,Australia,8.08,8.78,4.88,6.07
+Yerevan,Armenia,2.06,3.18,1.4,2.21
+Manila,Philippines,1.58,3.16,1.42,2.27
+Brisbane,Australia,8.43,8.43,5.34,4.94
+Cuenca,Ecuador,2.0,3.5,1.49,3.14
+Canberra,Australia,8.78,9.83,4.94,5.61
+Manama,Bahrain,6.62,9.27,3.57,2.65
+Guayaquil,Ecuador,3.0,4.5,1.54,2.17
+Gold Coast,Australia,7.02,8.43,5.89,6.77
+Quezon City,Philippines,1.5,2.92,1.38,1.88
+Melbourne,Australia,8.43,8.43,5.54,5.44
+Perth,Australia,7.73,7.5,4.27,4.0
+Bari,Italy,3.44,3.44,1.83,2.52
+Bergamo,Italy,5.73,5.73,1.4,2.12
+Sydney,Australia,7.02,7.15,4.89,4.17
+Bologna,Italy,6.87,5.73,1.92,2.84
+Brescia,Italy,6.87,6.87,2.54,2.39
+Alexandria,Egypt,1.34,2.87,1.19,
+Quito,Ecuador,2.5,5.0,1.57,3.06
+Cagliari,Italy,5.73,4.58,1.76,1.83
+Catania,Italy,6.87,4.58,1.87,1.95
+Florence,Italy,6.87,6.87,2.04,2.98
+Genoa,Italy,6.87,5.73,2.34,3.01
+Paphos,Cyprus,4.01,4.01,1.73,2.06
+Milan,Italy,6.87,6.87,2.19,3.01
+Cairo,Egypt,1.72,2.87,1.31,1.95
+Florianopolis,Brazil,2.28,2.85,1.43,2.93
+Naples,Italy,5.73,4.58,2.57,2.81
+Baku,Azerbaijan,1.76,3.53,1.44,2.84
+Padova,Italy,6.87,4.58,1.93,2.59
+Palermo,Italy,5.73,,2.18,3.05
+"Albany, NY",United States,6.0,8.0,2.03,
+Reggio Nell'emilia,Italy,5.73,4.58,1.42,2.46
+Rimini,Italy,5.73,,1.35,1.67
+Rome,Italy,5.73,6.87,1.66,2.84
+Giza,Egypt,1.48,,,
+Trento,Italy,6.87,5.16,1.7,1.66
+Trieste,Italy,6.01,5.73,1.74,2.84
+Turin,Italy,5.73,4.58,1.65,2.05
+Verona,Italy,5.73,4.58,1.47,2.1
+"Syracuse, NY",United States,6.89,7.5,2.98,4.74
+"Greenville, SC",United States,6.0,7.5,1.65,1.75
+"Gainesville, FL",United States,5.5,7.5,1.73,
+Singapore,Singapore,7.79,9.35,4.77,4.68
+San Salvador,El Salvador,2.0,3.25,2.23,2.76
+Fethiye,Turkey,3.38,4.51,1.94,2.42
+Riga,Latvia,5.73,5.73,1.91,2.23
+Nis,Serbia,2.93,3.41,0.76,1.98
+Liverpool,United Kingdom,6.63,5.97,3.21,3.09
+Pecs,Hungary,1.72,2.29,1.29,2.46
+"Nanaimo, BC",Canada,5.82,5.82,2.65,
+"Vancouver, WA",United States,6.75,8.0,2.16,3.38
+Seoul,South Korea,3.32,5.31,2.05,2.71
+Phnom Penh,Cambodia,1.5,2.75,1.1,2.04
+Bali,Indonesia,2.35,3.15,2.52,2.86
+Colombo,Sri Lanka,2.24,3.21,2.08,2.79
+Kaunas,Lithuania,5.33,5.04,1.73,2.12
+Baghdad,Iraq,3.81,3.81,2.19,2.22
+Alanya,Turkey,3.38,3.1,1.86,
+Addis Ababa,Ethiopia,0.9,3.0,0.74,1.25
+"Huntsville, AL",United States,6.0,7.5,1.68,
+Beijing,China,1.02,2.18,0.87,1.8
+Cape Town,South Africa,2.95,3.54,1.39,1.96
+Durban,South Africa,2.21,2.36,1.52,1.8
+Vilnius,Lithuania,5.73,5.73,1.67,2.13
+Erbil (Irbil),Iraq,4.58,3.81,1.66,2.11
+Johannesburg,South Africa,2.65,2.95,1.59,1.96
+Chengdu,China,1.31,2.18,0.79,1.45
+Chongqing,China,1.16,2.18,0.84,1.64
+Pretoria,South Africa,2.36,3.54,1.61,1.98
+Guangzhou,China,1.16,2.18,1.04,1.8
+Luxembourg,Luxembourg,6.87,5.73,2.25,2.57
+Torrevieja,Spain,3.44,,0.87,
+Hua Hin,Thailand,2.13,2.89,1.71,2.96
+Haifa,Israel,9.68,10.32,3.8,4.7
+"Ann Arbor, MI",United States,7.0,8.0,1.91,3.65
+Petah Tikva,Israel,10.64,9.52,2.7,3.53
+Ramat Gan,Israel,9.68,,3.26,4.18
+Nanjing,China,1.45,2.18,0.94,1.48
+Kaohsiung,Taiwan,1.56,2.5,1.61,2.21
+Tel Aviv-Yafo,Israel,10.32,10.32,3.91,4.07
+Taipei,Taiwan,2.81,3.57,1.72,2.16
+Guildford,United Kingdom,8.62,6.63,2.42,
+Skopje,North Macedonia,2.79,3.35,1.1,1.54
+Shanghai,China,1.31,2.62,0.91,1.69
+"Brooklyn, NY",United States,8.0,9.0,2.65,3.5
+Bangkok,Thailand,3.05,4.57,1.81,3.26
+Chiang Mai,Thailand,2.29,3.88,1.74,3.2
+Shenzhen,China,1.45,2.18,0.91,2.12
+Accra,Ghana,1.53,2.44,1.28,1.99
+Amman,Jordan,8.46,10.23,4.81,5.05
+Wuhan,China,1.09,,0.72,1.78
+Xi'an,China,0.73,1.38,0.76,1.82
+Phuket,Thailand,2.13,3.66,1.77,3.09
+Dar es Salaam,Tanzania,0.96,1.92,0.9,1.56
+Kazan,Russia,3.58,3.58,0.9,1.64
+Queretaro (Santiago de Querétaro),Mexico,2.66,4.48,2.23,3.92
+Guatemala City,Guatemala,3.26,4.89,1.71,2.66
+Sliema,Malta,4.58,5.16,1.78,2.42
+Bhubaneswar,India,1.66,3.22,1.88,2.78
+Chisinau,Moldova,1.72,2.01,1.23,1.94
+Da Nang,Vietnam,0.95,2.28,0.79,2.2
+"Lethbridge, AB",Canada,5.1,,,
+Hanoi,Vietnam,0.95,1.9,0.94,1.69
+Ho Chi Minh City,Vietnam,1.14,1.9,0.92,1.64
+Bishkek,Kyrgyzstan,1.37,1.77,1.24,1.9
+Tunis,Tunisia,1.71,2.74,1.35,1.64
+Amsterdam,Netherlands,6.87,5.73,1.85,3.38
+Tomsk,Russia,1.19,3.58,0.91,2.19
+Delft,Netherlands,6.01,5.73,1.51,2.74
+Eindhoven,Netherlands,6.3,5.73,1.65,2.75
+Groningen,Netherlands,6.87,5.16,1.57,2.64
+Haarlem,Netherlands,8.02,5.73,1.55,2.48
+Leiden,Netherlands,8.02,5.16,1.5,2.69
+Rotterdam,Netherlands,6.87,5.73,1.51,2.41
+Utrecht,Netherlands,6.87,6.87,1.34,2.52
+Beirut,Lebanon,4.0,5.0,1.26,2.21
+Kampala,Uganda,1.33,2.26,1.15,2.08
+Bergen,Norway,12.39,10.41,3.53,4.22
+"Lexington, KY",United States,5.0,,2.72,
+Oslo,Norway,12.5,12.5,3.39,4.25
+Trondheim,Norway,12.5,13.28,3.69,4.52
+Krakow (Cracow),Poland,4.82,4.29,1.14,1.75
+"Fort Lauderdale, FL",United States,5.0,6.0,2.02,2.02
+Gdansk,Poland,3.75,4.15,1.16,1.74
+"Nashville, TN",United States,6.5,8.0,2.51,3.97
+Gdynia,Poland,4.02,4.02,1.16,1.61
+Nairobi,Kenya,2.31,2.7,2.18,2.67
+Katowice,Poland,3.75,4.82,1.06,1.71
+Tbilisi,Georgia,2.58,3.68,1.63,2.11
+Suzhou,China,2.18,4.36,1.05,2.44
+Muscat,Oman,13.0,13.0,5.54,8.89
+Poznan,Poland,3.35,3.88,1.11,1.53
+Szczecin,Poland,3.21,3.48,1.14,1.59
+Warsaw,Poland,4.96,4.82,1.41,2.08
+Wroclaw,Poland,4.02,4.82,1.27,1.9
+Dusseldorf,Germany,5.61,4.58,1.02,1.63
+Braga,Portugal,3.44,2.86,1.25,1.69
+Noida,India,1.93,2.68,1.73,2.76
+Coimbra,Portugal,2.29,,1.23,2.56
+Hong Kong,Hong Kong (China),6.42,6.38,1.79,2.29
+Funchal,Portugal,2.86,2.58,1.42,2.58
+Lisbon,Portugal,3.44,3.44,1.32,2.52
+Tirana,Albania,3.22,4.58,1.64,1.95
+Porto,Portugal,3.44,4.58,1.25,2.38
+"Batumi, Ajara",Georgia,1.84,2.21,1.42,1.96
+Vlore,Albania,2.4,3.3,1.74,1.81
+Changsha,China,1.24,1.89,1.03,1.54
+Brasov,Romania,3.37,3.37,1.23,2.01
+Bucharest,Romania,3.37,3.37,1.28,1.82
+Ahmedabad,India,3.08,5.36,2.1,3.57
+Cluj-Napoca,Romania,3.37,4.05,1.25,1.78
+Craiova,Romania,2.27,,1.33,1.66
+Graz,Austria,5.73,5.16,1.52,2.1
+Bangalore,India,2.2,4.29,1.99,3.0
+Innsbruck,Austria,5.56,4.87,1.38,1.95
+Galati,Romania,2.25,3.26,0.99,1.29
+Bhopal,India,1.93,3.0,1.61,2.81
+Iasi,Romania,2.7,3.71,1.26,2.19
+Chennai,India,1.61,3.22,1.76,2.81
+Joao Pessoa,Brazil,1.8,,1.5,
+Coimbatore,India,1.93,3.75,1.76,3.2
+Oradea,Romania,2.25,3.37,1.06,1.8
+Delhi,India,2.36,3.22,1.89,2.66
+Linz,Austria,6.19,5.79,1.65,1.76
+Salzburg,Austria,5.73,5.5,1.48,1.81
+Gurgaon,India,2.68,3.22,2.1,2.67
+Sibiu,Romania,3.15,4.05,1.01,1.39
+Guwahati,India,1.29,3.48,1.57,2.23
+Vienna,Austria,6.3,5.73,1.44,2.0
+Hyderabad,India,2.14,4.29,1.72,2.78
+Villach,Austria,5.67,4.87,1.24,1.25
+Indore,India,1.61,2.95,1.97,3.29
+Jaipur,India,2.68,3.81,1.99,2.58
+Targu Mures,Romania,2.02,2.47,1.12,1.61
+Timisoara,Romania,2.7,3.37,1.17,1.82
+Kolkata,India,1.61,3.0,1.68,2.54
+Lucknow (Lakhnau),India,1.61,2.36,1.64,2.66
+Chelyabinsk,Russia,3.1,2.03,0.83,1.67
+Mumbai,India,2.68,4.29,2.15,3.36
+Kaliningrad,Russia,1.49,2.68,1.11,2.15
+Pune,India,2.68,4.29,2.14,3.34
+Khabarovsk,Russia,1.19,,0.97,2.12
+Rajkot,India,2.14,,,
+Minsk,Belarus,1.34,2.17,1.05,1.87
+Harare,Zimbabwe,1.5,2.0,1.26,1.83
+Surat,India,3.22,3.48,2.08,3.48
+Thane,India,2.25,,1.66,2.49
+Krasnodar,Russia,0.95,2.38,0.9,2.1
+Vadodara,India,2.68,3.22,1.64,2.58
+Moscow,Russia,4.77,3.58,1.15,2.34
+Bandung,Indonesia,3.08,3.82,1.96,3.42
+Nizhny Novgorod,Russia,1.1,2.38,1.09,2.05
+Damascus,Syria,1.75,,0.96,
+Jakarta,Indonesia,2.94,4.11,2.35,3.37
+Antwerp,Belgium,5.16,5.73,1.77,2.07
+Lviv,Ukraine,2.5,3.01,0.8,1.34
+Novosibirsk,Russia,1.79,3.58,0.86,1.93
+Brussels,Belgium,5.73,5.73,2.43,2.85
+Gent,Belgium,5.73,5.73,2.0,2.49
+Surabaya,Indonesia,2.64,4.4,1.79,3.08
+Rostov-on-Don (Rostov-na-donu),Russia,1.19,2.38,0.97,2.18
+Aguascalientes,Mexico,1.96,3.36,1.82,3.5
+Vladivostok,Russia,,,1.02,2.33
+Sharjah,United Arab Emirates,,,2.48,2.82
+"Tulsa, OK",United States,,,1.96,
+Beersheba,Israel,,,3.48,3.84
+Tyumen,Russia,,,0.99,1.91
+Patna,India,,,1.63,
+Krasnoyarsk,Russia,,,1.02,2.34

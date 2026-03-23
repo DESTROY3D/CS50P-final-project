@@ -1,0 +1,6 @@
+.env
+.cache/
+output.json
+__pycache__/
+venv/
+*.pyc

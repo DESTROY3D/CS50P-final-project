@@ -1,0 +1,8 @@
+requests
+serpapi
+dotenv
+bs4
+openmeteo-requests
+requests-cache
+retry-requests
+numpy
